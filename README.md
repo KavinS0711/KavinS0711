@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+### This github profile is currently a work in progress
+Hope to finish this soon
+
 <!--
 **KavinS0711/KavinS0711** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
