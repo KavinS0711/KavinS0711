@@ -85,8 +85,5 @@ Does an AI weather model beat a real physics simulation?
   <img height="165" src="https://streak-stats.demolab.com?user=KavinS0711&hide_border=true&background=0d1117&ring=BA5FD2&fire=BA5FD2&currStreakLabel=BA5FD2&sideLabels=c9d1d9&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" />
 </div>
 
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=KavinS0711&bg_color=0d1117&color=c9d1d9&line=BA5FD2&point=ffffff&area=true&area_color=7B2FF7&hide_border=true" />
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:BA5FD2,100:7B2FF7&height=120&section=footer" width="100%" />
