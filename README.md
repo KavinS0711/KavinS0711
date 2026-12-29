@@ -18,7 +18,7 @@ Ten cars, three circuits, and rain that changes how the car drives. It's built w
 <td width="50%" valign="top">
 <a href="https://github.com/KavinS0711/neural-networks"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/neural-network-dark.svg"><img src="assets/neural-network-light.svg" width="100%" alt="A small neural network learning XOR, step by step"></picture></a>
 <h3>Neural Networks</h3>
-<p>My own network learning XOR, replayed from a real training run. It has 25 parameters and no PyTorch, and I wrote it by hand. Next up: handwritten digits, then a CNN.</p>
+<p>My own networks, with no PyTorch. The one above is learning XOR with 25 parameters, replayed from a real training run. The newest has 2,410 and reads handwritten digits, getting about 97% right on images it never trained on. Next up: a NumPy version, then a CNN.</p>
 <p><sub>Python, autograd based on <a href="https://github.com/karpathy/micrograd">micrograd</a></sub></p>
 <p><a href="https://github.com/KavinS0711/neural-networks">See the code</a></p>
 </td>
